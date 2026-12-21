@@ -85,7 +85,9 @@ Manuelle Änderungen können sowohl in der Hauptansicht als auch im Dateninput-F
 - **Strg+Z** oder Button **Rückgängig**: Letzte Änderung rückgängig machen.
 - **Strg+Y** oder Button **Wiederherstellen**: Rückgängig gemachte Änderung wiederherstellen.
 
-Die Änderungshistorie wird beim Laden neuer Daten sowie bei der Übernahme des Ergebnisses einer Generierung automatisch zurückgesetzt. Wird eine Generierung abgebrochen, bevor eine Lösung gefunden wurde, oder schlägt sie fehl, bleibt die Historie erhalten.
+Dazu gehören auch die Änderungen in den Fenstern „Zusatz" (siehe [5.3 Zusätzliche Einstellungen für einzelne Teams](05_startbildschirm.md#53-zusaetzliche-einstellungen-fuer-einzelne-teams)) und „Partnerschaften" (siehe [5.4 Partnerschaften](05_startbildschirm.md#54-partnerschaften)) sowie das Ausgleichen der Heim- und Auswärtsspiele einer Gruppe über den Button **Heim/Auswärts ausgleichen** (siehe [5.2 Gruppensicht](05_startbildschirm.md#52-gruppensicht)).
+
+Die Änderungshistorie wird beim Laden neuer Daten sowie bei der Übernahme des Ergebnisses einer Generierung automatisch zurückgesetzt; nach einer Generierung sind **Rückgängig** und **Wiederherstellen** daher deaktiviert. Das gilt auch für die Auswahl in der Konfliktauflösung, die direkt auf die Generierung folgt (siehe [6.1 Konflikte beheben](06_generierung.md#61-konflikte-beheben)); Änderungen über **Konflikte neu auflösen** können dagegen rückgängig gemacht werden. Wird eine Generierung abgebrochen, bevor eine Lösung gefunden wurde, oder schlägt sie fehl, bleibt die Historie erhalten.
 Um auf den Stand vor der Generierung zurückzukehren, wird automatisch ein Backup angelegt (siehe [7.1 Backup laden](07_sonstige_funktionen.md#71-backup-laden)).
 
 ---

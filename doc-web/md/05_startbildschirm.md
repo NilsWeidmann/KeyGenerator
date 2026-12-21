@@ -34,6 +34,8 @@ Daraufhin werden alle Mannschaften dieses Vereins in der Tabelle rechts angezeig
 Oberhalb der Tabelle befinden sich vier Dropdown-Menüs (`A`, `B`, `X`, `Y`) mit `-` (keine Schlüsselzahl) und den Schlüsselzahlen 1 bis zum Referenzraster der jeweiligen Spielwochen.
 Hier können Sie die Schlüsselzahlen auf Vereinsebene einstellen (komfortabler geht dies über die Seite [4. Manuelle Eingabe: Vereinstabelle](04_manuelle_eingabe.md#linke-spalte-vereinstabelle)).
 Die Werte A und B bzw. X und Y sind jeweils aneinander gekoppelt: Wenn Sie eine Schlüsselzahl für A eingeben, wird die entgegengesetzte Schlüsselzahl für B automatisch berechnet (und umgekehrt).
+Die Dropdown-Menüs zeigen immer ein gegenläufiges Paar an: Sind die gespeicherten Schlüsselzahlen keines (z.B. aus einer Datei einer älteren Programmversion), ergibt sich die Schlüsselzahl für B aus der für A (bzw. Y aus X).
+Sobald ein Generierungsergebnis vorliegt, sind die vier Dropdown-Menüs gesperrt, damit die Vereins-Schlüsselzahlen nicht im Widerspruch zu den Schlüsselzahlen der Mannschaften stehen. Nach **Schlüssel löschen** sind sie wieder bearbeitbar.
 
 ### Tabellenspalten
 
@@ -43,8 +45,9 @@ Die Werte A und B bzw. X und Y sind jeweils aneinander gekoppelt: Wenn Sie eine 
 | Team | Name der Mannschaft |
 | Gruppe | Name der Gruppe, in der die Mannschaft spielt |
 | Wunsch | Mögliche Schlüsselzahlen, abgeleitet aus der Vereins-Schlüsselzahl für die Spielwoche der Mannschaft und umgerechnet auf das Raster ihrer Gruppe (gibt es mehrere parallele Schlüsselzahlen, werden alle angezeigt); leer, solange der Verein für diese Spielwoche keine Schlüsselzahl hat |
-| Schlüssel | Zugewiesene Schlüsselzahl nach der Generierung |
+| Schlüssel | Zugewiesene Schlüsselzahl nach der Generierung; bei Mannschaften ohne Spielwoche nach der Generierung ein Dropdown-Menü (siehe [Nach der Generierung](#nach-der-generierung-schluesselzahlen-aendern-und-heimauswaerts)) |
 | Zusatz | Schaltfläche zum Öffnen des Zusatz-Dialogs (siehe [5.3 Zusätzliche Einstellungen für einzelne Teams](#53-zusaetzliche-einstellungen-fuer-einzelne-teams)) |
+| Heim/Auswärts | Nur nach einer Generierung: Anzahl der Heim- und Auswärtsspiele der Mannschaft, z.B. `5H 4A` (siehe [Nach der Generierung](#nach-der-generierung-schluesselzahlen-aendern-und-heimauswaerts)) |
 
 ### Farbcodierung in der Vereinsansicht
 
@@ -86,18 +89,22 @@ Jeder Listeneintrag zeigt den Gruppennamen sowie die Teamanzahl und die Rastergr
 Oberhalb der Tabelle erscheint das Feld **Raster**, in dem die Rastergröße der Gruppe ausgewählt werden kann (eine komfortablere Alternative bietet die Seite [4. Manuelle Eingabe: Gruppentabelle](04_manuelle_eingabe.md#linke-spalte-gruppentabelle)).
 Angeboten werden nur zulässige Rastergrößen: gerade Zahlen, die mindestens so groß sind wie die Anzahl der Mannschaften in der Gruppe (aufgerundet auf eine gerade Zahl), bis maximal 14. Für eine Gruppe mit 11 Mannschaften stehen also z.B. nur die Rastergrößen 12 und 14 zur Auswahl; eine kleinere Rastergröße wird erst angeboten, wenn Mannschaften aus der Gruppe entfernt wurden.
 Die maximale Rastergröße gilt nur für die Standard-Konfiguration. Durch das Bearbeiten oder Laden einer anderen Konfiguration (siehe [7.4 Konfiguration bearbeiten](07_sonstige_funktionen.md#74-konfiguration-bearbeiten)) können beliebig große Raster verwendet werden.
+Nach der Generierung ist das Feld **Raster** gesperrt, weil eine andere Rastergröße nicht mehr zu den vergebenen Schlüsselzahlen passen würde. Das gilt auch, wenn ein gespeichertes Ergebnis wieder geladen wird. Um die Rastergröße zu ändern, laden Sie am besten das Backup von vor der Generierung (siehe [7.1 Backup laden](07_sonstige_funktionen.md#71-backup-laden)): Damit wird der Stand vor der Generierung sauber wiederhergestellt. Alternativ wird das Feld auch wieder freigegeben, wenn alle Schlüsselzahlen gelöscht werden.
+
+Rechts neben dem Feld **Raster** befindet sich die Schaltfläche **Heim/Auswärts ausgleichen**. Sie verteilt die Schlüsselzahlen der Mannschaften ohne Spielwoche der ausgewählten Gruppe so, dass Heim- und Auswärtsspiele aller Mannschaften der Gruppe möglichst ausgeglichen sind; Mannschaften mit Spielwoche behalten ihre Schlüsselzahl. Das Ergebnis wird sofort übernommen und kann mit **Rückgängig** in einem Schritt zurückgenommen werden. Ein blauer Hinweis im oberen Bereich der Übersicht nennt die Summe der Abweichungen vorher und nachher; wird das Ausgleichen abgelehnt, erscheint stattdessen eine rote Fehlermeldung. Wie das Ausgleichen genau funktioniert und wann es abgelehnt wird, beschreibt Abschnitt [6.3 Abschluss der Generierung](06_generierung.md#heim-und-auswaertsspiele-ausgleichen); nach jeder Generierung wird es ohnehin einmal automatisch für alle Gruppen ausgeführt.
 
 ### Tabellenspalten in der Gruppenansicht
 
-Die Tabelle zeigt folgende Spalten (die Spalte "Woche" ist in der Gruppenansicht *nicht* sichtbar), wobei alle Spalten nur zur Anzeige verfügbar sind:
+Die Tabelle zeigt folgende Spalten (die Spalte "Woche" ist in der Gruppenansicht *nicht* sichtbar). Vor der Generierung sind alle Spalten nur zur Anzeige verfügbar; danach kann die Schlüsselzahl von Mannschaften ohne Spielwoche geändert werden (siehe unten).
 
 | Spalte | Bedeutung |
 |--------|-----------|
 | Team | Name der Mannschaft |
 | Gruppe | Name der Gruppe |
 | Wunsch | Benötigte Schlüsselzahl(en) |
-| Schlüssel | Zugewiesene oder vorgegebene Schlüsselzahl |
+| Schlüssel | Zugewiesene oder vorgegebene Schlüsselzahl; bei Mannschaften ohne Spielwoche nach der Generierung ein Dropdown-Menü |
 | Zusatz | Schaltfläche zum Öffnen des Zusatz-Dialogs (siehe [5.3](#53-zusaetzliche-einstellungen-fuer-einzelne-teams)) |
+| Heim/Auswärts | Nur nach einer Generierung: Anzahl der Heim- und Auswärtsspiele der Mannschaft, z.B. `5H 4A` |
 
 ### Farbcodierung in der Gruppenansicht
 
@@ -126,6 +133,14 @@ Orange eingefärbte Zeilen weisen auf Konflikte hin, die auch im Nachgang über 
 > - **Gelb**: Teams, deren Verein noch keine Schlüsselzahl hat (z.B. Borussia Duesseldorf, BV Borussia Dortmund). Es können weder Wunsch noch Schlüsselzahl angezeigt werden.
 > - **Weiß**: 1. FC Saarbrücken-TT I hat keine Spielwoche (Woche = `-`) und somit auch keine Wunsch-Schlüsselzahl.
 
+### Nach der Generierung: Schlüsselzahlen ändern und Heim/Auswärts
+
+Sobald ein Generierungsergebnis vorliegt, ändern sich Gruppen- und Vereinsansicht wie folgt (bis die Schlüsselzahlen über **Schlüssel löschen** gelöscht werden):
+
+- **Spalte „Heim/Auswärts"**: Ganz rechts zeigt eine zusätzliche Spalte für jede Mannschaft die Anzahl ihrer Heim- und Auswärtsspiele, z.B. `5H 4A` für 5 Heim- und 4 Auswärtsspiele. Gezählt werden nur Spiele gegen Schlüsselzahlen, die eine andere Mannschaft der Gruppe hat: Ist eine Schlüsselzahl unbesetzt, ist die Mannschaft an dem Spieltag, an dem sie gegen diese Schlüsselzahl spielen würde, spielfrei. Wird die Rastergröße der Gruppe als Doppelrunde gespielt, zählen beide Runden. Eine Mannschaft ohne Schlüsselzahl zeigt `–`.
+- **Schlüsselzahl von Mannschaften ohne Spielwoche**: In der Spalte **Schlüssel** erscheint bei Mannschaften ohne Spielwoche ein Dropdown-Menü. Es bietet die eigene Schlüsselzahl der Mannschaft und alle anderen Schlüsselzahlen des Rasters an, die keine andere Mannschaft der Gruppe hat und die die Heim-/Auswärtsvorgaben der Mannschaft erfüllen (Spielfrei-Wünsche schränken die Auswahl nicht ein). Einen leeren Eintrag gibt es nicht: Eine Schlüsselzahl kann nur gegen eine freie getauscht, aber nicht entfernt werden. Nach jeder Auswahl werden die angebotenen Schlüsselzahlen aktualisiert, und die Änderung kann rückgängig gemacht werden. So können Sie z.B. die Heim-/Auswärtsbilanz einzelner Mannschaften gezielt verbessern.
+- **Vereins-Schlüsselzahlen**: Die Dropdown-Menüs **A**, **B**, **X** und **Y** der Vereinsansicht sind gesperrt (siehe [5.1 Vereinsansicht](#51-vereinsansicht)).
+
 ## 5.3 Zusätzliche Einstellungen für einzelne Teams
 
 Mit einem Klick auf das Bearbeiten-Symbol (Stift) in der Spalte **Zusatz** öffnet sich der Dialog "Zusatz".
@@ -148,10 +163,11 @@ Unterhalb der Spielwochenauswahl befindet sich eine Tabelle mit zwei Spalten:
 
 Die Anzahl der angezeigten Spieltage wird dynamisch anhand der Rastergröße der Gruppe bestimmt.
 Bei einer Gruppe mit Rastergröße 12 werden beispielsweise 11 Spieltage angezeigt, bei Rastergröße 10 entsprechend 9.
+Wird die Rastergröße der Gruppe als Doppelrunde gespielt (siehe [7.4 Konfiguration bearbeiten](07_sonstige_funktionen.md#74-konfiguration-bearbeiten)), sind es doppelt so viele Spieltage (Hin- und Rückrunde). In der Standardkonfiguration gilt das für Rastergröße 6: Hier werden 10 statt 5 Spieltage angezeigt.
 
 Mit `Spielfrei` tragen Sie einen Spielfreiwunsch ein: Die Generierung versucht dann, dem Team an diesem Spieltag kein Spiel zuzuweisen, sie garantiert es aber nicht. Feste Heim- und Auswärtsspiele hält die Generierung dagegen in jedem Fall ein. Weder Spielfrei- noch Heim-/Auswärtswünsche werden aus der Terminmeldung übernommen; sie werden ausschließlich hier eingetragen.
 
-Bestätigen Sie Ihre Eingaben mit **Speichern** oder verwerfen Sie sie mit **Abbrechen**.
+Bestätigen Sie Ihre Eingaben mit **Speichern** oder verwerfen Sie sie mit **Abbrechen**. Gespeicherte Änderungen können mit **Rückgängig** zurückgenommen werden (siehe [3.4 Rückgängig und Wiederherstellen](03_datenimport.md#34-rueckgaengig-und-wiederherstellen)).
 
 **Hinweis:** Verwenden Sie diese Funktion sparsam, da sie die Schlüsselzahlfindung erheblich erschwert und unter Umständen eine gute Lösung verhindern kann.
 
@@ -209,7 +225,7 @@ Die Zeile wird sofort entfernt.
 ### Änderungen speichern
 
 Bestätigen Sie Ihre Eingaben mit **Speichern** oder verwerfen Sie sie mit **Abbrechen**.
-Gespeicherte Partnerschaften werden in der aktuellen Sitzung dauerhaft hinterlegt und beim Export über **Speichern** (oder **Strg+S**) in die Datei `Data.json` einbezogen.
+Gespeicherte Partnerschaften werden in der aktuellen Sitzung dauerhaft hinterlegt und beim Export über **Speichern** (oder **Strg+S**) in die Datei `Data.json` einbezogen. Die Änderungen können mit **Rückgängig** zurückgenommen werden (siehe [3.4 Rückgängig und Wiederherstellen](03_datenimport.md#34-rueckgaengig-und-wiederherstellen)).
 
 > **Beispiel: Partnerschaft zwischen DJK Franz-Sales-Haus Essen und SV Union Velbert**
 >

@@ -25,6 +25,10 @@ Folgende Dateien können in die Anwendung importiert bzw. aus ihr exportiert wer
 Die Daten werden im JSON-Format gespeichert und geladen.
 Ein älteres CSV-Format wird weiterhin unterstützt (siehe [7.5 CSV exportieren und importieren](07_sonstige_funktionen.md#75-csv-exportieren-und-importieren-historisches-format)).
 
+**Zeichensatz:** Alle importierten Dateien dürfen im Zeichensatz UTF-8 (mit oder ohne Byte-Order-Mark) oder Windows-1252 („ANSI") vorliegen. Umlaute und andere Sonderzeichen werden in beiden Fällen korrekt gelesen – etwa wenn eine `Tabellen.csv` in Excel bearbeitet und erneut gespeichert wurde oder eine Terminmeldung Umlaute als einfache Zeichen enthält. Alle exportierten CSV-Dateien (`Results.csv`, `Terminmeldung.csv`, `Log.csv` und das historische CSV-Format) werden als UTF-8 mit Byte-Order-Mark geschrieben, damit Excel Sonderzeichen korrekt anzeigt.
+
+**Umlaute in Namen:** Wie bei der manuellen Eingabe werden Umlaute und ß in Vereins-, Gruppen- und Mannschaftsnamen auch beim Import ersetzt (aus „ü" wird z.B. „ue"), und zwar beim Import aus Click-TT (`Tabellen.csv` und Terminmeldung), beim Laden von `Data.json` und beim Import des historischen CSV-Formats. Dieselbe Datei ergibt so in der Web- und in der Desktop-Anwendung dieselben Namen.
+
 ---
 
 [← 1. Einleitung](01_einleitung.md) | [Inhaltsverzeichnis](README.md) | [3. Datenimport →](03_datenimport.md)

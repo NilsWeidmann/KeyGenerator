@@ -69,6 +69,9 @@ Wählen Sie dazu im Dropdown-Menü "Gruppen" die gewünschte Gruppe aus.
 Neben dem Dropdown-Menü erscheint das Feld **Raster**, in dem die Rastergröße der Gruppe angezeigt und ausgewählt werden kann (eine komfortablere Alternative bietet dafür die manuelle Dateneingabe, Abschnitt [4.2 Manueller Datenimport](04_datenimport.md#linke-seite-gruppentabelle)).
 Angeboten werden nur zulässige Rastergrößen: gerade Zahlen, die mindestens so groß sind wie die Anzahl der Mannschaften in der Gruppe (aufgerundet auf eine gerade Zahl), bis maximal 14. Für eine Gruppe mit 11 Mannschaften stehen also z.B. nur die Rastergrößen 12 und 14 zur Auswahl; eine kleinere Rastergröße wird erst angeboten, wenn Mannschaften aus der Gruppe entfernt wurden.
 Die maximale Rastergröße gilt nur für die Standard-Konfiguration. Durch das Bearbeiten oder Laden einer anderen Konfiguration (siehe [7.5 Konfiguration bearbeiten](07_sonstige_funktionen.md#75-konfiguration-bearbeiten)) können beliebig große Raster verwendet werden.
+Nach der Generierung ist das Feld **Raster** gesperrt, weil eine andere Rastergröße nicht mehr zu den vergebenen Schlüsselzahlen passen würde. Das gilt auch, wenn ein gespeichertes Ergebnis wieder geladen wird. Um die Rastergröße zu ändern, laden Sie am besten das Backup von vor der Generierung (siehe [7.1 Backup laden](07_sonstige_funktionen.md#71-backup-laden)): Damit wird der Stand vor der Generierung sauber wiederhergestellt. Alternativ wird das Feld auch wieder freigegeben, wenn alle Schlüsselzahlen gelöscht werden.
+
+Unterhalb des Feldes **Raster**, rechts neben der Beschriftung **Bearbeiten:**, befindet sich der Button **Heim/Auswärts ausgleichen**. Er verteilt die Schlüsselzahlen der Mannschaften ohne Spielwoche der ausgewählten Gruppe so, dass Heim- und Auswärtsspiele aller Mannschaften der Gruppe möglichst ausgeglichen sind; Mannschaften mit Spielwoche behalten ihre Schlüsselzahl. Das Ergebnis wird sofort übernommen und kann mit **Rückgängig** in einem Schritt zurückgenommen werden. Eine Meldung nennt die Summe der Abweichungen vorher und nachher. Wie das Ausgleichen genau funktioniert und wann es abgelehnt wird, beschreibt Abschnitt [6.2 Abschluss der Generierung](06_generierung.md#heim-und-auswaertsspiele-ausgleichen); nach jeder Generierung wird es ohnehin einmal automatisch für alle Gruppen ausgeführt.
 
 ### Tabellenspalten in der Gruppensicht
 
@@ -129,10 +132,11 @@ Unterhalb der Spielwochenauswahl befindet sich eine Tabelle mit zwei Spalten:
 
 Die Anzahl der angezeigten Spieltage wird dynamisch anhand der Rastergröße der Gruppe bestimmt.
 Bei einer Gruppe mit Rastergröße 12 werden beispielsweise 11 Spieltage angezeigt, bei Rastergröße 10 entsprechend 9.
+Wird die Rastergröße der Gruppe als Doppelrunde gespielt (siehe [7.5 Konfiguration bearbeiten](07_sonstige_funktionen.md#75-konfiguration-bearbeiten)), sind es doppelt so viele Spieltage (Hin- und Rückrunde). In der Standardkonfiguration gilt das für Rastergröße 6: Hier werden 10 statt 5 Spieltage angezeigt.
 
 Mit `Spielfrei` tragen Sie einen Spielfreiwunsch ein: Die Generierung versucht dann, dem Team an diesem Spieltag kein Spiel zuzuweisen, sie garantiert es aber nicht. Feste Heim- und Auswärtsspiele hält die Generierung dagegen in jedem Fall ein. Weder Spielfrei- noch Heim-/Auswärtswünsche werden aus der Terminmeldung übernommen; sie werden ausschließlich hier eingetragen.
 
-Bestätigen Sie Ihre Eingaben mit **OK** oder verwerfen Sie sie mit **Abbrechen**.
+Bestätigen Sie Ihre Eingaben mit **OK** oder verwerfen Sie sie mit **Abbrechen**. Mit **OK** übernommene Änderungen können mit **Rückgängig** zurückgenommen werden (siehe [3.4 Rückgängig und Wiederherstellen](03_vorbereitungen.md#34-rueckgaengig-und-wiederherstellen)).
 
 **Hinweis:** Verwenden Sie diese Funktion sparsam, da sie die Schlüsselzahlfindung erheblich erschwert und unter Umständen eine gute Lösung verhindern kann.
 
@@ -189,7 +193,7 @@ Die Zeile wird sofort entfernt.
 
 ### Änderungen speichern
 
-Die Partnerschaften werden automatisch gespeichert, wenn Sie das Fenster **Partnerschaften** schließen.
+Die Partnerschaften werden automatisch gespeichert, wenn Sie das Fenster **Partnerschaften** schließen. Die Änderungen können anschließend mit **Rückgängig** zurückgenommen werden (siehe [3.4 Rückgängig und Wiederherstellen](03_vorbereitungen.md#34-rueckgaengig-und-wiederherstellen)).
 
 > **Beispiel: Partnerschaft zwischen DJK Franz-Sales-Haus Essen und SV Union Velbert**
 >

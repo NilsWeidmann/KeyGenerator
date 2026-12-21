@@ -108,9 +108,11 @@ Ein Klick auf das Bearbeiten-Symbol (Stift) in der Spalte **Zusatz** öffnet den
 Wählen Sie zunächst in der Gruppentabelle (links oben) die gewünschte Gruppe aus.
 In der oberen rechten Ecke der rechten Spalte erscheint dann die Schaltfläche **+ Team**.
 Klicken Sie darauf, um die Daten für eine neue Mannschaft einzugeben.
-Wählen Sie dort den Verein aus und tragen Sie ggf. die Mannschaftsnummer ein.
+Wählen Sie dort den Verein aus, tragen Sie ggf. die Mannschaftsnummer ein und wählen Sie unter **Woche** die Spielwoche der Mannschaft (`A`, `B`, `X`, `Y` oder `-` für keine Zuordnung).
 Klicken Sie auf **Hinzufügen**, um die Mannschaft der Gruppe hinzuzufügen, sofern noch Platz vorhanden ist (Rastergröße nicht überschritten).
 Die Mannschaftsnummer ist optional; eine Mannschaft ohne Nummer erhält den Namen ihres Vereins.
+
+Auch in der Vereinsansicht steht oben rechts die Schaltfläche **+ Team** zur Verfügung. Der Verein ist dort bereits festgelegt; wählen Sie stattdessen die **Gruppe** aus, tragen Sie ggf. die Mannschaftsnummer ein und wählen Sie die **Woche**. Ist die gewählte Gruppe bereits voll, wird die Mannschaft nicht hinzugefügt, und eine Fehlermeldung erscheint. Mit **Abbrechen** wird keine Mannschaft angelegt.
 
 **Mannschaften umbenennen:**
 Der Teamname kann sowohl in der Gruppen- als auch in der Vereinsansicht direkt in der Mannschaftstabelle bearbeitet werden.
@@ -124,6 +126,15 @@ Klicken Sie auf das Lösch-Symbol (Papierkorb) in der letzten Spalte der entspre
 Am unteren Rand der Seite befinden sich die Schaltflächen **Speichern & zur Übersicht** und **Abbrechen**.
 Ein Klick auf **Speichern & zur Übersicht** übernimmt alle Änderungen und wechselt zur Übersichtsseite.
 Ein Klick auf **Abbrechen** verwirft die seit dem letzten Speichern vorgenommenen Änderungen und kehrt zur vorherigen Seite zurück.
+
+Verlassen Sie die Seite auf anderem Weg – etwa über einen Link in der Seitenleiste oder die Zurück-Taste des Browsers –, obwohl seit dem letzten Speichern Änderungen vorgenommen wurden, erscheint der Dialog **Änderungen speichern** mit der Frage „Wollen Sie die Änderungen speichern?":
+
+- **Speichern** sichert die Änderungen und verlässt die Seite.
+- **Verwerfen** verwirft die Änderungen und verlässt die Seite.
+- **Abbrechen** schließt den Dialog; Sie bleiben auf der Seite und können weiterarbeiten.
+
+Wurden keine Änderungen vorgenommen (oder alle wieder rückgängig gemacht), wird die Seite ohne Rückfrage verlassen.
+Beim Schließen oder Neuladen des Browser-Tabs mit ungespeicherten Änderungen zeigt der Browser eine eigene Sicherheitsabfrage.
 
 ---
 

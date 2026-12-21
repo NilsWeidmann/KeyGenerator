@@ -19,17 +19,18 @@ Die folgende Übersicht zeigt alle Fenster der Anwendung und wie diese vom Start
 - **[Speichern]** → Dateiauswahldialog (nur beim ersten Speichern)
 - **[Sonstiges]** → Sonstiges
   - Backup laden
-  - Ergebnisse exportieren
+  - Ergebnisse exportieren (sobald jede Mannschaft eine Schlüsselzahl hat)
   - Terminmeldung speichern
-  - Konflikte neu auflösen → Alternativen
+  - Konflikte neu auflösen → Alternativen (sobald jede Mannschaft eine Schlüsselzahl hat)
   - Generator-Tests / Tests aus Datei
-  - Konfiguration bearbeiten → Konfiguration (Allgemein, Altersklassen, Spielplan je Raster, Plausibilitätsprüfung; Importieren, Exportieren, Standard laden, Prüfen, Übernehmen, Abbrechen)
+  - Konfiguration bearbeiten → Konfiguration (Allgemein, Altersklassen, Spielplan je Raster mit Kontrollkästchen Doppelrunde, Plausibilitätsprüfung; Importieren, Exportieren, Standard laden, Prüfen, Übernehmen, Abbrechen)
   - CSV exportieren/importieren (historisch)
   - Alle Schlüssel löschen
   - Abbrechen
 - **[Vereinssicht]** → Liste mit Teams des Vereins
   - **[Partner]** → Partnerschaften des ausgewählten Vereins
 - **[Gruppensicht]** → Liste mit Teams der Gruppe
+  - **[Heim/Auswärts ausgleichen]** → Heim- und Auswärtsspiele der ausgewählten Gruppe ausgleichen
 - **[Rechtsklick auf Team]** (im Startbildschirm und im Dateninput) → Zusatz (Spielwochen-/Spieltagseinstellung)
 
 ---

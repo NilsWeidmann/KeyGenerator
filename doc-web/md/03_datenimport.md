@@ -89,6 +89,13 @@ Er ist erst verfügbar, nachdem Schritt 1 abgeschlossen wurde.
 1. Klicken Sie auf **Durchsuchen...** im zweiten Schritt.
 2. Wählen Sie eine HTML-Datei aus, die die Terminmeldungen enthält. Diese muss zuvor wie in den Abschnitten [B.2](B_download_aus_click-tt.md#b2-terminmeldung-als-pdf-datei-herunterladen) – [B.4](B_download_aus_click-tt.md#b4-terminmeldung-in-eine-html-datei-konvertieren) beschrieben erstellt worden sein. Wir hoffen, dass in naher Zukunft ein direkter Download der Terminmeldung in Click-TT zur Verfügung steht.
 3. Nach dem Import erscheint eine grüne Bestätigung mit der Anzahl der geladenen Vereine. Spielfreiwünsche und Heim-/Auswärtswünsche werden aus der Terminmeldung nicht übernommen, da sie dort nur als Freitext-Bemerkungen stehen; tragen Sie sie bei Bedarf im Dialog „Zusatz" als **Spielfrei**, **Heimspiel** bzw. **Auswärtsspiel** ein (siehe [5.3 Zusätzliche Einstellungen für einzelne Teams](05_startbildschirm.md#53-zusaetzliche-einstellungen-fuer-einzelne-teams)).
+4. Unter der Bestätigung erscheint gegebenenfalls ein gelber Kasten „Hinweise zur Terminmeldung" mit einer Liste von Auffälligkeiten; die Daten werden trotzdem übernommen:
+   - Vereine und Mannschaften aus der Terminmeldung, die in der Gruppeneinteilung nicht enthalten sind, z.B. „Die Mannschaft … aus der Terminmeldung ist in der Gruppeneinteilung nicht enthalten." Sie werden nicht übernommen. Prüfen Sie, ob die richtige `Tabellen.csv` geladen wurde oder ein Verein in Click-TT anders geschrieben ist.
+   - Mannschaften, die in der Terminmeldung mehrfach mit widersprüchlichen Angaben (Spielwoche oder Spieltage) vorkommen, z.B. weil eine Terminmeldung doppelt in die PDF-Datei aufgenommen wurde. Es gilt jeweils die spätere Angabe; der Hinweis nennt beide Angaben.
+
+Hat die HTML-Datei nicht die erwartete Struktur – meist, weil sie in PDF24 nicht im Modus **Nur Text** erzeugt wurde –, erscheint eine Fehlermeldung, die auf diesen Modus hinweist. Wandeln Sie die PDF-Datei dann wie in Abschnitt [B.4](B_download_aus_click-tt.md#b4-terminmeldung-in-eine-html-datei-konvertieren) beschrieben erneut um.
+
+Umlaute in Vereins-, Gruppen- und Mannschaftsnamen werden in Schritt 1 und 2 automatisch ersetzt (siehe [2. Dateistruktur](02_dateistruktur.md)).
 
 Schritt 2 ist optional: Bereits nach erfolgreichem Abschluss von Schritt 1 (oder nach dem Laden einer JSON-Datei mit Gruppen in Schritt 3) wird die Schaltfläche **Zur Übersicht →** am unteren Rand der Seite aktiv; alternativ können Sie auch über den Link **Übersicht** in der Seitenleiste zur zentralen Arbeitsfläche wechseln.
 
@@ -101,6 +108,8 @@ Dieser Schritt ist unabhängig von den anderen Schritten und kann auch ohne vorh
 2. Wählen Sie eine JSON-Datei aus (z.B. `Data.json`).
 3. Nach dem Laden werden alle Vereine, Gruppen und Mannschaften in der Anwendung wiederhergestellt, und die in der Datei gespeicherten Referenzraster werden eingestellt.
 
+Umlaute in Vereins-, Gruppen- oder Mannschaftsnamen werden beim Laden ersetzt (siehe [2. Dateistruktur](02_dateistruktur.md)). Eine auf der Seite **Konfiguration** übernommene Konfiguration bleibt beim Laden einer Datei in Kraft (siehe [7.4 Konfiguration bearbeiten](07_sonstige_funktionen.md#74-konfiguration-bearbeiten)).
+
 ## 3.4 Rückgängig und Wiederherstellen
 
 Manuelle Änderungen können sowohl auf der Seite **Übersicht** als auch auf der Seite **Manuelle Eingabe** rückgängig gemacht und wiederhergestellt werden.
@@ -108,6 +117,8 @@ Auf beiden Seiten stehen dafür folgende Schaltflächen bereit:
 
 - **↶ Rückgängig** (oder **Strg+Z**): Letzte Änderung rückgängig machen.
 - **↷ Wiederherstellen** (oder **Strg+Y**): Rückgängig gemachte Änderung wiederherstellen.
+
+Dazu gehören auch die Änderungen in den Dialogen „Zusatz" (siehe [5.3 Zusätzliche Einstellungen für einzelne Teams](05_startbildschirm.md#53-zusaetzliche-einstellungen-fuer-einzelne-teams)) und „Partnerschaften" (siehe [5.4 Partnerschaften](05_startbildschirm.md#54-partnerschaften)), nach einer Generierung das Ändern von Schlüsselzahlen in der Übersicht sowie das Ausgleichen der Heim- und Auswärtsspiele einer Gruppe über die Schaltfläche **Heim/Auswärts ausgleichen** (siehe [5.2 Gruppenansicht](05_startbildschirm.md#52-gruppenansicht)).
 
 Die Änderungshistorie wird beim Laden neuer Daten sowie bei der Übernahme des Ergebnisses einer Generierung automatisch zurückgesetzt. Wird eine Generierung abgebrochen, bevor eine Lösung gefunden wurde, oder schlägt sie fehl, bleibt die Historie erhalten.
 Um auf den Stand vor der Generierung zurückzukehren, wird automatisch ein Backup angelegt (siehe [7.1 Backup laden](07_sonstige_funktionen.md#71-backup-laden)).

@@ -36,7 +36,7 @@ Wiederholen Sie diesen Schritt für jede Gruppe Ihrer Gliederung.
 **Variante B**: Öffnen Sie über **Spielbetrieb Meldung** die Terminmeldung eines Vereins und laden Sie diese als PDF herunter (Spalte **Terminwünsche**).
 Wiederholen Sie diesen Schritt für jeden Verein Ihrer Gliederung.
 
-![Click-TT – Terminmeldung Borussia Duesseldorf](../../doc/png/B2-terminmeldung-borussia-düsseldorf.png)
+![Click-TT – Terminmeldung Borussia Duesseldorf](../../doc/png/B2-terminmeldung-borussia-duesseldorf.png)
 
 Die einzelnen PDF-Dateien werden im nächsten Schritt zu einer gemeinsamen PDF zusammengeführt.
 
@@ -51,16 +51,16 @@ Fügen Sie alle heruntergeladenen Terminmeldungs-PDFs hinzu.
 Wenn Sie alle PDF-Dateien in einem Ordner abgelegt haben, können Sie mithilfe der Tastenkombination STRG+A alle Dateien gleichzeitig auswählen und gemeinsam hinzufügen.
 Die Reihenfolge ist dabei unerheblich.
 
-![PDF24 – Erste Dateien hinzugefügt](../../doc/png/B3-pdf24-dateien-zusammenfügen.png)
+![PDF24 – Erste Dateien hinzugefügt](../../doc/png/B3-pdf24-dateien-zusammenfuegen.png)
 
 Nachdem Sie "Öffnen" angeklickt und die Dateien hochgeladen haben, sollten die Dokumente in einer Miniaturansicht sichtbar sein. Klicken Sie anschließend auf **Zusammenfügen**:
 
-![PDF24 – Alle Dateien hinzugefügt](../../doc/png/B3-pdf24-dateien-zusammenfügen-2.png)
+![PDF24 – Alle Dateien hinzugefügt](../../doc/png/B3-pdf24-dateien-zusammenfuegen-2.png)
 
 Nach einigen Sekunden erscheint im unteren Bereich eine Textmeldung, dass PDF24 die Dateien zu einem einzigen PDF-Dokument zusammengefügt hat.
 Sie können dieses Dokument zunächst umbenennen (z.B. in "Terminmeldung.pdf"), und anschließend über den Download-Button herunterladen.
 
-![PDF24 – Zusammengeführte PDF bereit zum Download](../../doc/png/B3-pdf24-dateien-zusammengefügt.png)
+![PDF24 – Zusammengeführte PDF bereit zum Download](../../doc/png/B3-pdf24-dateien-zusammengefuegt.png)
 
 ## B.4 Terminmeldung in eine HTML-Datei konvertieren
 

@@ -46,6 +46,13 @@ Der untere Bereich ("Terminmeldung") dient dem Import der Vereinsinformationen u
 1. Klicken Sie auf den Button **Durchsuchen** rechts.
 2. Wählen Sie eine HTML-Datei aus, die die Terminmeldungen enthält. Diese muss zuvor wie in den Abschnitten [B.2](B_download_aus_click-tt.md#b2-terminmeldung-als-pdf-datei-herunterladen) – [B.4](B_download_aus_click-tt.md#b4-terminmeldung-in-eine-html-datei-konvertieren) beschrieben erstellt worden sein. Wir hoffen, dass in naher Zukunft ein direkter Download der Terminmeldung in Click-TT zur Verfügung steht. 
 3. Nach dem Import erscheinen links die Vereine und rechts die Mannschaften des jeweils ausgewählten Vereins. Die Spalten A, B, X und Y zeigen die Schlüsselzahlen der Vereine nur an; vorgegebene Schlüsselzahlen einer höheren Ebene tragen Sie im Fenster „Dateninput" ein (Abschnitt 4.2). Spielfreiwünsche und Heim-/Auswärtswünsche werden aus der Terminmeldung nicht übernommen, da sie dort nur als Freitext-Bemerkungen stehen; tragen Sie sie bei Bedarf im Fenster „Zusatz" als **Spielfrei**, **Heimspiel** bzw. **Auswärtsspiel** ein (siehe [5.3 Zusätzliche Einstellungen für einzelne Teams](05_startbildschirm.md#53-zusaetzliche-einstellungen-fuer-einzelne-teams)). 
+4. Nach dem Import erscheint gegebenenfalls die Meldung „Hinweise zur Terminmeldung" mit einer Liste von Auffälligkeiten; die Daten werden trotzdem übernommen:
+   - Vereine und Mannschaften aus der Terminmeldung, die in der Gruppeneinteilung nicht enthalten sind, z.B. „Die Mannschaft … aus der Terminmeldung ist in der Gruppeneinteilung nicht enthalten." Sie werden nicht übernommen. Prüfen Sie, ob die richtige `Tabellen.csv` geladen wurde oder ein Verein in Click-TT anders geschrieben ist.
+   - Mannschaften, die in der Terminmeldung mehrfach mit widersprüchlichen Angaben (Spielwoche oder Spieltage) vorkommen, z.B. weil eine Terminmeldung doppelt in die PDF-Datei aufgenommen wurde. Es gilt jeweils die spätere Angabe; die Meldung nennt beide Angaben.
+
+Hat die HTML-Datei nicht die erwartete Struktur – meist, weil sie in PDF24 nicht im Modus **Nur Text** erzeugt wurde –, erscheint eine Fehlermeldung, die auf diesen Modus hinweist. Wandeln Sie die PDF-Datei dann wie in Abschnitt [B.4](B_download_aus_click-tt.md#b4-terminmeldung-in-eine-html-datei-konvertieren) beschrieben erneut um.
+
+Umlaute in Vereins-, Gruppen- und Mannschaftsnamen werden bei beiden Importen automatisch ersetzt (siehe [2. Dateistruktur](02_dateistruktur.md)).
 
 Klicken Sie abschließend auf **Speichern**, um die Daten in eine JSON-Datei zu exportieren.
 Der Button befindet sich unten rechts im Fenster.
@@ -55,6 +62,7 @@ Alternativ werden Sie beim Schließen des Fensters gefragt, ob Sie die Änderung
 
 Die manuelle Eingabe von Daten erfolgt über den Button **Manuell** auf dem Startbildschirm.
 Es öffnet sich das Fenster "Dateninput", das in drei nebeneinander angeordnete Bereiche unterteilt ist: eine Gruppentabelle (links), eine Vereinstabelle (Mitte) und eine Mannschaftstabelle (rechts).
+Jede der drei Tabellen hat ganz rechts eine Spalte mit einem Lösch-Button (Papierkorb-Symbol); alternativ wird eine markierte Zeile mit der Entfernen-Taste gelöscht.
 
 ### Linke Seite: Gruppentabelle
 
@@ -76,7 +84,7 @@ Klicken Sie auf eine Zeile in der Gruppentabelle, um die zugehörigen Mannschaft
 Die Spalte "Woche" ist in diesem Modus ausgeblendet; der Teamname ist direkt bearbeitbar.
 
 **Gruppen löschen:**
-Markieren Sie die Zeile der zu löschenden Gruppe und drücken Sie die Entfernen-Taste.
+Klicken Sie auf den Lösch-Button (Papierkorb) in der Zeile der zu löschenden Gruppe, oder markieren Sie die Zeile und drücken Sie die Entfernen-Taste.
 Eine Gruppe kann nur gelöscht werden, wenn sie keine Mannschaften mehr enthält; andernfalls erscheint eine Fehlermeldung.
 
 > **Ansicht: Dateninput – Gruppenansicht**
@@ -116,7 +124,7 @@ Es können nur Zahlen eingetragen werden, die für das eingestellte Referenzrast
 Die Umbenennung wird automatisch auf die Teamnamen aller Mannschaften des Vereins übertragen.
 
 **Vereine löschen:**
-Markieren Sie die Zeile des zu löschenden Vereins und drücken Sie die Entfernen-Taste.
+Klicken Sie auf den Lösch-Button (Papierkorb) in der Zeile des zu löschenden Vereins, oder markieren Sie die Zeile und drücken Sie die Entfernen-Taste.
 Ein Verein kann nur gelöscht werden, wenn keine seiner Mannschaften noch einer Gruppe zugeordnet ist; andernfalls erscheint eine Fehlermeldung mit den betroffenen Gruppen.
 
 > **Beispiel: Vorgegebene Schlüsselzahlen**
@@ -138,14 +146,17 @@ Die rechte Tabelle zeigt Mannschaftsdaten in zwei alternativen Anzeigemodi:
 - **Gruppenansicht**: Wird aktiviert durch Klick auf eine Zeile in der **Gruppentabelle** (links). Zeigt alle Mannschaften der ausgewählten Gruppe. Die Spalte "Woche" ist ausgeblendet. Der Teamname (Spalte "Team") ist direkt bearbeitbar.
 - **Vereinsansicht**: Wird aktiviert durch Klick auf eine Zeile in der **Vereinstabelle** (Mitte). Zeigt alle Mannschaften des ausgewählten Vereins gruppenübergreifend. Die Spalte "Woche" ist sichtbar und bearbeitbar (`A`, `B`, `X`, `Y` oder leer für keine Zuordnung). Der Teamname ist auch in diesem Modus direkt bearbeitbar.
 
-Die Spalten der Tabelle entsprechen denen der Hauptansicht (Woche, Team, Gruppe, Wunsch, Schlüssel). Die Spalten Gruppe, Schlüssel und Wunsch sind stets nur zur Anzeige.
+Die Spalten der Tabelle entsprechen denen der Hauptansicht (Woche, Team, Gruppe, Wunsch, Schlüssel); ganz rechts folgt die Spalte mit dem Lösch-Button. Die Spalten Gruppe, Schlüssel und Wunsch sind stets nur zur Anzeige.
 
 Ein **Rechtsklick** auf eine Mannschaft in der Tabelle öffnet den Zusatz-Dialog (siehe [5.3 Zusätzliche Einstellungen für einzelne Teams](05_startbildschirm.md#53-zusaetzliche-einstellungen-fuer-einzelne-teams)), in dem für einzelne Spieltage Heimspiel-, Auswärtsspiel- und Spielfrei-Vorgaben eingetragen werden können.
 
 **Mannschaften anlegen:**
 Wählen Sie zunächst in der Gruppentabelle (links) die gewünschte Gruppe aus.
 **Doppelklicken** Sie anschließend in der Vereinstabelle (Mitte) auf den Vereinsnamen.
-Die Mannschaft wird der Gruppe hinzugefügt, sofern noch Platz vorhanden ist (Rastergröße nicht überschritten). Sie erhält zunächst den Namen ihres Vereins; eine Mannschaftsnummer können Sie anschließend durch Umbenennen ergänzen.
+Sofern in der Gruppe noch Platz vorhanden ist (Rastergröße nicht überschritten), öffnet sich der Dialog **Team hinzufügen**.
+Tragen Sie dort ggf. die Mannschaftsnummer ein und wählen Sie unter **Woche** die Spielwoche der Mannschaft (`A`, `B`, `X`, `Y` oder `-` für keine Zuordnung).
+Mit **Hinzufügen** wird die Mannschaft der Gruppe hinzugefügt, mit **Abbrechen** wird keine Mannschaft angelegt.
+Die Mannschaftsnummer ist optional; eine Mannschaft ohne Nummer erhält den Namen ihres Vereins. Den Teamnamen können Sie später in der Mannschaftstabelle ändern, die Woche in der Vereinsansicht.
 
 **Mannschaften umbenennen:**
 Der Teamname kann sowohl in der Gruppen- als auch in der Vereinsansicht direkt in der Mannschaftstabelle bearbeitet werden.
@@ -153,7 +164,7 @@ Dabei muss der Name weiterhin mit dem Vereinsnamen beginnen (z.B. "Borussia Dues
 Ungültige Eingaben werden automatisch zurückgesetzt.
 
 **Mannschaften löschen:**
-Wählen Sie die zu entfernende Mannschaft in der Tabelle aus und drücken Sie die Entfernen-Taste.
+Klicken Sie auf den Lösch-Button (Papierkorb) in der Zeile der zu entfernenden Mannschaft, oder wählen Sie die Mannschaft in der Tabelle aus und drücken Sie die Entfernen-Taste.
 
 **Speichern:**
 Das Fenster "Dateninput" besitzt einen **Speichern**-Button (oder **Strg+S**) sowie einen **Abbrechen**-Button.
@@ -166,6 +177,7 @@ Wurden keine Änderungen vorgenommen, schließt das Fenster ohne Rückfrage.
 Wenn Sie bereits zu einem früheren Zeitpunkt Daten gespeichert haben, können Sie diese über den Button **Aus Datei** laden.
 Es öffnet sich ein Dateiauswahldialog, in dem Sie eine JSON-Datei auswählen können (z.B. `Data.json`).
 Nach dem Laden werden alle Vereine, Gruppen und Mannschaften in der Anwendung wiederhergestellt, und die in der Datei gespeicherten Referenzraster werden eingestellt (siehe [3.2 Referenzraster einstellen](03_vorbereitungen.md#32-referenzraster-einstellen)).
+Enthält die Datei Umlaute in Vereins-, Gruppen- oder Mannschaftsnamen, werden diese beim Laden ersetzt (siehe [2. Dateistruktur](02_dateistruktur.md)).
 
 ---
 

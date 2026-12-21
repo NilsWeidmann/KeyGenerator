@@ -15,11 +15,13 @@ Die folgende Übersicht zeigt alle Seiten der Web-Anwendung und wie diese von de
 - **Seitenleiste → Manuelle Eingabe** → Seite "Manuelle Eingabe" (`/data-entry`) – immer verfügbar; sind noch keine Daten geladen, beginnt die Seite mit einem leeren Datenbestand
   - Linke Spalte oben: Gruppentabelle
   - Linke Spalte unten: Vereinstabelle
-  - Rechte Spalte: Mannschaftstabelle (Gruppen- oder Vereinsansicht)
+  - Rechte Spalte: Mannschaftstabelle (Gruppen- oder Vereinsansicht) mit Schaltfläche **+ Team** in beiden Ansichten
   - Bearbeiten-Symbol bei Team → Dialog "Zusatz"
   - Schaltfläche **Speichern & zur Übersicht** → Übersicht
 - **Seitenleiste → Übersicht** → Seite "Übersicht" (`/editor`) – erst nach dem Laden von Daten
   - Umschaltleiste **Gruppenansicht** / **Vereinsansicht** → Ansichtswechsel
+  - Schaltfläche **Heim/Auswärts ausgleichen** (Gruppenansicht) → Heim- und Auswärtsspiele der ausgewählten Gruppe ausgleichen
+  - Nach einer Generierung: Spalte **Heim/Auswärts** und Schlüsselzahl-Dropdown bei Mannschaften ohne Spielwoche
   - Bearbeiten-Symbol bei Team → Dialog "Zusatz"
   - Schaltfläche **Partner** (Vereinsansicht) → Dialog "Partnerschaften" des ausgewählten Vereins
   - Schaltfläche **Generieren** → Backup anlegen → Seite "Optimierung"
@@ -33,7 +35,7 @@ Die folgende Übersicht zeigt alle Seiten der Web-Anwendung und wie diese von de
   - Nach Abschluss ohne Konflikte → automatisch zurück zur Übersicht
   - Nach Abschluss mit Konflikten → automatisch Seite "Konflikte auflösen" (sofern jede Mannschaft eine Schlüsselzahl hat)
   - Schaltflächen **Konflikte auflösen →** und **Zurück zur Übersicht** – nach Abschluss mit Konflikten, falls nicht jede Mannschaft eine Schlüsselzahl hat
-- **Seitenleiste → Konflikte auflösen** → Seite "Konflikte auflösen" (`/conflicts`) – nur nach abgeschlossener Generierung, bis ein Backup geladen oder neue Daten importiert werden
+- **Seitenleiste → Konflikte auflösen** → Seite "Konflikte auflösen" (`/conflicts`) – nur nach abgeschlossener Generierung, bis ein Backup geladen oder neue Daten importiert werden; aktiviert nur, wenn jede Mannschaft eine Schlüsselzahl hat
   - Linke Spalte: Liste der Konflikte
   - Rechte Spalte: Betroffene Teams mit Schlüsselzahl-Dropdowns
   - Schaltfläche **Vorschlag** → automatischer Lösungsvorschlag
@@ -41,10 +43,10 @@ Die folgende Übersicht zeigt alle Seiten der Web-Anwendung und wie diese von de
 
 Nach dem Laden von Daten bietet die Seitenleiste außerdem folgende Funktionen:
 
-- **Seitenleiste → Ergebnisse exportieren** → Download `Results.csv`
+- **Seitenleiste → Ergebnisse exportieren** → Download `Results.csv` – sobald jede Mannschaft eine Schlüsselzahl hat
 - **Seitenleiste → Terminmeldung exportieren** → Download `Terminmeldung.csv`
 - **Seitenleiste → Konfiguration** → Seite "Konfiguration" (`/configuration`)
-  - Allgemein, Altersklassen, Spielplan je Raster, Plausibilitätsprüfung
+  - Allgemein, Altersklassen, Spielplan je Raster mit Kontrollkästchen **Doppelrunde**, Plausibilitätsprüfung
   - Schaltflächen **Importieren** (Dateiauswahl-Dialog), **Exportieren** (Download `Config.json`), **Standard laden**, **Änderungen verwerfen**, **Prüfen**, **Übernehmen**
 - **Seitenleiste → CSV exportieren (historisch)** → Download `Historical.zip`
 - **Seitenleiste → CSV importieren (historisch)** → Dateiauswahl-Dialog
