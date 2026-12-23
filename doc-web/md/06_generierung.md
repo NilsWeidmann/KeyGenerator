@@ -132,16 +132,16 @@ Mithilfe dieser Übersicht können Sie die Schlüsselzahlen in Click-TT oder in 
 > **Beispiel: Vereinsansicht – Vergabe von parallelen und gegenläufigen Schlüsselzahlen**
 >
 > Der folgende Screenshot zeigt die ermittelten Schlüsselzahlen für die Mannschaften von Borussia Duesseldorf.
-> Durch die Generierung wurden die Vereins-Schlüsselzahlen **A=7, B=1, X=1, Y=6** ermittelt:
+> Durch die Generierung wurden die Vereins-Schlüsselzahlen **A=7, B=1, X=5, Y=10** ermittelt:
 >
 > ![Vereinsansicht nach der Generierung](../png/063-vereinssicht-nach-generierung.png)
 >
 > An diesem Beispiel lassen sich mehrere Aspekte ablesen:
 > - Alle Erwachsenen-Teams in Woche A erhalten Schlüsselzahl **7** (die Vereins-Schlüsselzahl für Spielwoche A). Die Damen-Mannschaft spielt ebenfalls in Woche A, aber in einer Gruppe mit Rastergröße 10, und erhält daher die *parallele* Schlüsselzahl **6**.
 > - Alle Teams in Woche B erhalten Schlüsselzahl **1** – die gegenläufige Zahl zu 7 im 12er-Raster.
-> - Alle Teams in Woche X erhalten Schlüsselzahl **1** (Vereins-Schlüsselzahl für Spielwoche X im 10er-Raster).
-> - Alle Teams in Woche Y erhalten Schlüsselzahl **6** – die gegenläufige Zahl zu 1 im 10er-Raster.
-> - **Ausnahme**: Borussia Duesseldorf II in der Jugend 13 hat Schlüsselzahl **10** statt 1, obwohl es in Woche X spielt. Das liegt daran, dass zwei Teams desselben Vereins in derselben Gruppe spielen und daher nicht dieselbe Schlüsselzahl erhalten können. Die Zahl 10 ist im 10er-Raster eine *ähnliche* Schlüsselzahl zu 1.
+> - Alle Teams in Woche X erhalten Schlüsselzahl **5** (Vereins-Schlüsselzahl für Spielwoche X im 10er-Raster).
+> - Alle Teams in Woche Y erhalten Schlüsselzahl **10** – die gegenläufige Zahl zu 5 im 10er-Raster.
+> - **Ausnahme**: Borussia Duesseldorf II in der Jugend 13 hat Schlüsselzahl **6** statt 5, obwohl es in Woche X spielt. Das liegt daran, dass zwei Teams desselben Vereins in derselben Gruppe spielen und daher nicht dieselbe Schlüsselzahl erhalten können. Die Zahl 6 ist im 10er-Raster eine *ähnliche* Schlüsselzahl zu 5.
 
 Zusätzlich können Sie die Ergebnisse über den Link **Ergebnisse exportieren** in der Seitenleiste als CSV-Datei herunterladen (siehe [7.2 Ergebnisse exportieren](07_sonstige_funktionen.md#72-ergebnisse-exportieren)).
 

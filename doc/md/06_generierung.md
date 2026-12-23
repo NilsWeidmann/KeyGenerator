@@ -106,7 +106,7 @@ Mithilfe dieser Übersicht können Sie die Schlüsselzahlen in Click-TT oder in 
 >
 > Alle 12 Schlüsselzahlen (1–12) sind genau einmal vergeben – es gibt keine Konflikte.
 > Die Spalte "Wunsch" zeigt die aus der Vereins-Schlüsselzahl abgeleiteten Wunschzahlen.
-> Beim 1. FC Saarbrücken-TT I ist kein Wunsch eingetragen, da der Verein keine vorgegebene Schlüsselzahl und auch keine Spielwoche hatte – die Zeile ist daher weiß, und die Zahl 4 wurde frei zugewiesen.
+> Beim 1. FC Saarbrücken-TT I ist kein Wunsch eingetragen, da der Verein keine vorgegebene Schlüsselzahl und auch keine Spielwoche hatte – die Zeile ist daher weiß, und die Zahl 6 wurde frei zugewiesen. Als Mannschaft ohne Spielwoche hat sie in der Spalte "Schlüssel" ein Dropdown-Menü, über das ihr eine andere freie Schlüsselzahl zugewiesen werden kann; die Spalte "Heim/Auswärts" zeigt für jede Mannschaft die Anzahl ihrer Heim- und Auswärtsspiele (siehe [5.2 Gruppensicht](05_startbildschirm.md#nach-der-generierung-schluesselzahlen-aendern-und-heimauswaerts)).
 
 > **Beispiel: Gruppensicht 1. Bezirksliga 3 Erwachsene nach der Generierung**
 >
@@ -117,16 +117,17 @@ Mithilfe dieser Übersicht können Sie die Schlüsselzahlen in Click-TT oder in 
 > **Beispiel: Vereinssicht – Vergabe von parallelen und gegenläufigen Schlüsselzahlen**
 >
 > Der folgende Screenshot zeigt die ermittelten Schlüsselzahlen für die Mannschaften von Borussia Duesseldorf.
-> Durch die Generierung wurden die Vereins-Schlüsselzahlen **A=7, B=1, X=6, Y=1** ermittelt:
+> Durch die Generierung wurden die Vereins-Schlüsselzahlen **A=5, B=11, X=6, Y=1** ermittelt. Die Dropdown-Menüs A, B, X und Y sind nach der Generierung gesperrt:
 >
 > ![Vereinssicht nach der Generierung](../png/063-vereinssicht-nach-generierung.png)
 >
 > An diesem Beispiel lassen sich mehrere Aspekte ablesen:
-> - Alle Erwachsenen-Teams in Woche A erhalten Schlüsselzahl **7** (die Vereins-Schlüsselzahl für Spielwoche A). Die Damen-Mannschaft spielt ebenfalls in Woche A, aber in einer Gruppe mit Rastergröße 10, und erhält daher die *parallele* Schlüsselzahl **6**.
-> - Alle Teams in Woche B erhalten Schlüsselzahl **1** – die gegenläufige Zahl zu 7 im 12er-Raster.
+> - Alle Erwachsenen-Teams in Woche A erhalten Schlüsselzahl **5** (die Vereins-Schlüsselzahl für Spielwoche A). Die Damen-Mannschaft spielt ebenfalls in Woche A, aber in einer Gruppe mit Rastergröße 10, und erhält daher die *parallele* Schlüsselzahl – hier zufällig ebenfalls **5**.
+> - Alle Teams in Woche B erhalten Schlüsselzahl **11** – die gegenläufige Zahl zu 5 im 12er-Raster.
 > - Alle Teams in Woche X erhalten Schlüsselzahl **6** (Vereins-Schlüsselzahl für Spielwoche X im 10er-Raster).
 > - Alle Teams in Woche Y erhalten Schlüsselzahl **1** – die gegenläufige Zahl zu 6 im 10er-Raster.
-> - **Ausnahme**: Borussia Duesseldorf II in der Jugend 13 hat Schlüsselzahl **5** statt 6, obwohl es in Woche X spielt. Das liegt daran, dass zwei Teams desselben Vereins in derselben Gruppe spielen und daher nicht dieselbe Schlüsselzahl erhalten können. Die Zahl 5 ist im 10er-Raster eine *ähnliche* Schlüsselzahl zu 6.
+> - **Ausnahme**: Borussia Duesseldorf I in der Jugend 13 hat Schlüsselzahl **5** statt 6, obwohl es in Woche X spielt. Das liegt daran, dass zwei Teams desselben Vereins in derselben Gruppe spielen und daher nicht dieselbe Schlüsselzahl erhalten können. Die Zahl 5 ist im 10er-Raster eine *ähnliche* Schlüsselzahl zu 6.
+> - Die Spalte "Heim/Auswärts" zeigt für jede Mannschaft die Anzahl ihrer Heim- und Auswärtsspiele.
 
 
 

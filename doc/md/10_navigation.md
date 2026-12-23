@@ -31,6 +31,7 @@ Die folgende Übersicht zeigt alle Fenster der Anwendung und wie diese vom Start
   - **[Partner]** → Partnerschaften des ausgewählten Vereins
 - **[Gruppensicht]** → Liste mit Teams der Gruppe
   - **[Heim/Auswärts ausgleichen]** → Heim- und Auswärtsspiele der ausgewählten Gruppe ausgleichen
+- Nach einer Generierung (Vereins- und Gruppensicht): Spalte **Heim/Auswärts** und Schlüsselzahl-Dropdown bei Mannschaften ohne Spielwoche
 - **[Rechtsklick auf Team]** (im Startbildschirm und im Dateninput) → Zusatz (Spielwochen-/Spieltagseinstellung)
 
 ---

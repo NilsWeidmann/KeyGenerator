@@ -10,7 +10,7 @@ Die folgenden Abschnitte beschreiben die beiden Ansichten der Datentabelle sowie
 
 In der Vereinssicht wählen Sie im Dropdown-Menü "Vereine" einen Verein aus.
 Daraufhin werden alle Mannschaften dieses Vereins in der Tabelle rechts angezeigt.
-Die Spielwoche kann bearbeitet werden, alle anderen Spalten sind nur zur Anzeige vorhanden.
+Die Spielwoche kann bearbeitet werden, nach einer Generierung außerdem die Schlüsselzahl von Mannschaften ohne Spielwoche (siehe [Nach der Generierung](#nach-der-generierung-schluesselzahlen-aendern-und-heimauswaerts)); alle anderen Spalten sind nur zur Anzeige vorhanden.
 
 ### Tabellenspalten
 
@@ -20,7 +20,8 @@ Die Spielwoche kann bearbeitet werden, alle anderen Spalten sind nur zur Anzeige
 | Team | Name der Mannschaft |
 | Gruppe | Name der Gruppe, in der die Mannschaft spielt |
 | Wunsch | Mögliche Schlüsselzahlen, abgeleitet aus der Vereins-Schlüsselzahl für die Spielwoche der Mannschaft und umgerechnet auf das Raster ihrer Gruppe (gibt es mehrere parallele Schlüsselzahlen, werden alle angezeigt); leer, solange der Verein für diese Spielwoche keine Schlüsselzahl hat |
-| Schlüssel | Zugewiesene Schlüsselzahl nach der Generierung |
+| Schlüssel | Zugewiesene Schlüsselzahl nach der Generierung; bei Mannschaften ohne Spielwoche nach der Generierung ein Dropdown-Menü (siehe [Nach der Generierung](#nach-der-generierung-schluesselzahlen-aendern-und-heimauswaerts)) |
+| Heim/Auswärts | Nur nach einer Generierung: Anzahl der Heim- und Auswärtsspiele der Mannschaft, z.B. `5H 4A` (siehe [Nach der Generierung](#nach-der-generierung-schluesselzahlen-aendern-und-heimauswaerts)) |
 
 ### Farbcodierung in der Vereinssicht
 
@@ -39,6 +40,8 @@ Die Zeilen werden je nach Spielwoche farblich hervorgehoben:
 Oberhalb der Tabelle befinden sich vier Dropdown-Menüs (`A`, `B`, `X`, `Y`) mit `-` (keine Schlüsselzahl) und den Schlüsselzahlen 1 bis zum Referenzraster der jeweiligen Spielwochen.
 Hier können Sie die Schlüsselzahlen auf Vereinsebene einstellen (deutlich komfortabler geht dies über das Fenster zur manuellen Dateneingabe, Abschnitt [4.2 Manueller Datenimport](04_datenimport.md#mittlere-seite-vereinstabelle)).
 Die Werte A und B bzw. X und Y sind jeweils aneinander gekoppelt: Wenn Sie eine Schlüsselzahl für A eingeben, wird die entgegengesetzte Schlüsselzahl für B automatisch berechnet (und umgekehrt).
+Die Dropdown-Menüs zeigen immer ein gegenläufiges Paar an: Sind die gespeicherten Schlüsselzahlen keines (z.B. aus einer Datei einer älteren Programmversion), ergibt sich die Schlüsselzahl für B aus der für A (bzw. Y aus X).
+Sobald ein Generierungsergebnis vorliegt, sind die vier Dropdown-Menüs gesperrt, damit die Vereins-Schlüsselzahlen nicht im Widerspruch zu den Schlüsselzahlen der Mannschaften stehen. Nach **Sonstiges** → **Alle Schlüssel löschen** sind sie wieder bearbeitbar.
 
 
 
@@ -75,14 +78,15 @@ Unterhalb des Feldes **Raster**, rechts neben der Beschriftung **Bearbeiten:**, 
 
 ### Tabellenspalten in der Gruppensicht
 
-Die Tabelle zeigt folgende Spalten (die Spalte "Woche" ist in der Gruppensicht *nicht* sichtbar), wobei alle Spalten nur zur Anzeige verfügbar sind:
+Die Tabelle zeigt folgende Spalten (die Spalte "Woche" ist in der Gruppensicht *nicht* sichtbar), wobei alle Spalten nur zur Anzeige verfügbar sind – mit Ausnahme der Schlüsselzahl von Mannschaften ohne Spielwoche nach einer Generierung:
 
 | Spalte | Bedeutung |
 |--------|-----------|
 | Team | Name der Mannschaft |
 | Gruppe | Name der Gruppe |
 | Wunsch | Benötigte Schlüsselzahl(en) |
-| Schlüssel | Zugewiesene oder vorgegebene Schlüsselzahl |
+| Schlüssel | Zugewiesene oder vorgegebene Schlüsselzahl; bei Mannschaften ohne Spielwoche nach der Generierung ein Dropdown-Menü |
+| Heim/Auswärts | Nur nach einer Generierung: Anzahl der Heim- und Auswärtsspiele der Mannschaft, z.B. `5H 4A` |
 
 ### Farbcodierung in der Gruppensicht
 
@@ -110,6 +114,15 @@ Orange eingefärbte Zeilen weisen auf Konflikte hin, die auch im Nachgang über 
 > - **Blau**: Teams, deren Verein bereits eine vorgegebene Schlüsselzahl hat (z.B. SV Werder Bremen mit A=10). Die Wunsch-Schlüsselzahlen können berechnet werden, aber die Mannschafts-Schlüsselzahl fehlt noch.
 > - **Gelb**: Teams, deren Verein noch keine Schlüsselzahl hat (z.B. Borussia Duesseldorf, BV Borussia Dortmund). Es können weder Wunsch noch Schlüsselzahl angezeigt werden.
 > - **Weiß**: 1. FC Saarbrücken-TT I hat keine Spielwoche (Woche = `-`) und somit auch keine Wunsch-Schlüsselzahl.
+
+### Nach der Generierung: Schlüsselzahlen ändern und Heim/Auswärts
+
+Sobald ein Generierungsergebnis vorliegt, ändern sich Gruppen- und Vereinssicht wie folgt (bis die Schlüsselzahlen über **Sonstiges** → **Alle Schlüssel löschen** gelöscht werden):
+
+- **Spalte „Heim/Auswärts"**: Ganz rechts zeigt eine zusätzliche Spalte für jede Mannschaft die Anzahl ihrer Heim- und Auswärtsspiele, z.B. `5H 4A` für 5 Heim- und 4 Auswärtsspiele. Gezählt werden nur Spiele gegen Schlüsselzahlen, die eine andere Mannschaft der Gruppe hat: Ist eine Schlüsselzahl unbesetzt, ist die Mannschaft an dem Spieltag, an dem sie gegen diese Schlüsselzahl spielen würde, spielfrei. Wird die Rastergröße der Gruppe als Doppelrunde gespielt, zählen beide Runden. Eine Mannschaft ohne Schlüsselzahl zeigt `–`.
+- **Schlüsselzahl von Mannschaften ohne Spielwoche**: In der Spalte **Schlüssel** erscheint bei Mannschaften ohne Spielwoche ein Dropdown-Menü. Es bietet die eigene Schlüsselzahl der Mannschaft und alle anderen Schlüsselzahlen des Rasters an, die keine andere Mannschaft der Gruppe hat, die alle Spieltag-Vorgaben der Mannschaft erfüllen (Heimspiel, Auswärtsspiel und Spielfrei) und die keinen gerade erfüllten Spielfrei-Wunsch einer anderen Mannschaft brechen: Eine unbesetzte Schlüsselzahl, gegen die eine andere Mannschaft an einem ihrer Spielfrei-Tage spielen würde, wird nicht angeboten, denn mit ihr hätte diese Mannschaft an dem Tag ein Spiel. Einen leeren Eintrag gibt es nicht: Eine Schlüsselzahl kann nur gegen eine freie getauscht, aber nicht entfernt werden. Die Auswahl wird sofort übernommen, danach werden die angebotenen Schlüsselzahlen aller Mannschaften aktualisiert. Mit **Rückgängig** (**Strg+Z**) können Sie die Änderung zurücknehmen. So können Sie z.B. die Heim-/Auswärtsbilanz einzelner Mannschaften gezielt verbessern.
+- **Vereins-Schlüsselzahlen**: Die Dropdown-Menüs **A**, **B**, **X** und **Y** der Vereinssicht sind gesperrt (siehe [Schlüsselzahlen auf Vereinsebene](#schluesselzahlen-auf-vereinsebene)).
+- **Spielwoche und Zusatz-Vorgaben**: Die Spalte „Woche" der Vereinssicht ist nicht mehr bearbeitbar, und das Fenster „Zusatz" zeigt Spielwoche und Spieltag-Vorgaben nur noch an (siehe [5.3 Zusätzliche Einstellungen für einzelne Teams](#53-zusaetzliche-einstellungen-fuer-einzelne-teams)), damit sie nicht im Widerspruch zu den vergebenen Schlüsselzahlen stehen. Auch das Fenster „Dateninput" lässt sich dann nur noch ansehen (siehe [4.2 Manueller Datenimport](04_datenimport.md#42-manueller-datenimport)).
 
 ## 5.3 Zusätzliche Einstellungen für einzelne Teams
 
@@ -139,6 +152,8 @@ Mit `Spielfrei` tragen Sie einen Spielfreiwunsch ein: Die Generierung versucht d
 Bestätigen Sie Ihre Eingaben mit **OK** oder verwerfen Sie sie mit **Abbrechen**. Mit **OK** übernommene Änderungen können mit **Rückgängig** zurückgenommen werden (siehe [3.4 Rückgängig und Wiederherstellen](03_vorbereitungen.md#34-rueckgaengig-und-wiederherstellen)).
 
 **Hinweis:** Verwenden Sie diese Funktion sparsam, da sie die Schlüsselzahlfindung erheblich erschwert und unter Umständen eine gute Lösung verhindern kann.
+
+**Nach der Generierung** öffnet sich das Fenster „Zusatz" nur noch zur Ansicht: Spielwoche und Spieltag-Vorgaben sind ausgegraut, statt des Hinweises zum sparsamen Einsatz erscheint ein Hinweis, dass sie nicht mehr geändert werden können, und es gibt nur noch den Button **Schließen**. Um sie zu ändern, laden Sie das Backup von vor der Generierung (siehe [7.1 Backup laden](07_sonstige_funktionen.md#71-backup-laden)) oder löschen alle Schlüsselzahlen (**Sonstiges** → **Alle Schlüssel löschen**, siehe [7.7 Alle Schlüssel löschen](07_sonstige_funktionen.md#77-alle-schluessel-loeschen)).
 
 > **Ansicht: Fenster „Zusatz"**
 >

@@ -11,6 +11,8 @@ Am oberen Rand der Seite befinden sich drei Schaltflächen: **↶ Rückgängig**
 
 Die Seite ist in zwei nebeneinander angeordnete Bereiche unterteilt: eine linke Spalte mit Gruppen- und Vereinstabelle sowie eine rechte Spalte mit der Mannschaftstabelle.
 
+**Nach der Generierung** lässt sich die Seite nur noch ansehen: Ein Hinweis oben auf der Seite weist darauf hin, alle Eingabefelder sind gesperrt, und die Schaltflächen **+ Gruppe**, **+ Verein**, **+ Team**, die Lösch-Symbole sowie **Rückgängig**, **Wiederherstellen**, **Speichern** und **Speichern & zur Übersicht** fehlen; **Abbrechen** heißt **Schließen**. Der Dialog „Zusatz" öffnet sich weiterhin, aber nur zur Ansicht. Um die Daten wieder bearbeiten zu können, laden Sie das Backup von vor der Generierung (siehe [7.1 Backup laden](07_sonstige_funktionen.md#71-backup-laden)) oder löschen alle Schlüsselzahlen mit **Schlüssel löschen** in der Übersicht.
+
 > **Ansicht: Manuelle Eingabe – leere Seite**
 >
 > Die Seite "Manuelle Eingabe" im Ausgangszustand: Links oben die noch leere Gruppentabelle, links unten die noch leere Vereinstabelle. Die rechte Spalte mit der Mannschaftstabelle erscheint erst, wenn eine Gruppe oder ein Verein ausgewählt wird.

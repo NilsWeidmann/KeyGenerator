@@ -64,6 +64,8 @@ Die manuelle Eingabe von Daten erfolgt über den Button **Manuell** auf dem Star
 Es öffnet sich das Fenster "Dateninput", das in drei nebeneinander angeordnete Bereiche unterteilt ist: eine Gruppentabelle (links), eine Vereinstabelle (Mitte) und eine Mannschaftstabelle (rechts).
 Jede der drei Tabellen hat ganz rechts eine Spalte mit einem Lösch-Button (Papierkorb-Symbol); alternativ wird eine markierte Zeile mit der Entfernen-Taste gelöscht.
 
+**Nach der Generierung** lässt sich das Fenster "Dateninput" nur noch ansehen: Ein Hinweis oberhalb der Tabellen weist darauf hin, keine Zelle kann bearbeitet und keine Zeile angelegt oder gelöscht werden (die Lösch-Buttons fehlen), **Speichern**, **Rückgängig** und **Wiederherstellen** sind gesperrt, und der Button **Abbrechen** heißt **Schließen**. Das Fenster „Zusatz" öffnet sich per Rechtsklick weiterhin, aber nur zur Ansicht. Um die Daten wieder bearbeiten zu können, laden Sie das Backup von vor der Generierung (siehe [7.1 Backup laden](07_sonstige_funktionen.md#71-backup-laden)) oder löschen alle Schlüsselzahlen (**Sonstiges** → **Alle Schlüssel löschen**).
+
 ### Linke Seite: Gruppentabelle
 
 Die linke Tabelle zeigt alle Gruppen mit folgenden Spalten:
