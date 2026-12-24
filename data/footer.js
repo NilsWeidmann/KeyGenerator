@@ -13,7 +13,8 @@ document.addEventListener("DOMContentLoaded", function () {
   <footer>
     <p>
       <a href="${prefix}impressum.html">Impressum</a> |
-      <a href="${prefix}datenschutz.html">Datenschutzerklärung</a>
+      <a href="${prefix}datenschutz.html">Datenschutzerklärung</a> |
+      <a href="${prefix}nutzungsbedingungen.html">Lizenz- und Nutzungsbedingungen</a>
     </p>
   </footer>`;
   document.body.insertAdjacentHTML('beforeend', footerHTML);

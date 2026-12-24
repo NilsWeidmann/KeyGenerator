@@ -143,7 +143,7 @@ Sie enthält je Generierungslauf den Zeitstempel, die Laufzeit, die Anzahl der K
 
 Die Seite **Entwickler-Tests** dient zum Testen des Generierungsalgorithmus und ist für die normale Anwendung nicht notwendig. Sie öffnen sie über den Eintrag **Entwickler-Tests** in der Seitenleiste.
 
-- **Laufzeit je Instanz (Sekunden)**: maximale Laufzeit der Generierung für jede einzelne Testinstanz.
+- **Laufzeit je Instanz (Sekunden)**: maximale Laufzeit der Generierung für jede einzelne Testinstanz. Ein Testlauf darf insgesamt nicht länger dauern als eine Generierung (300 Sekunden): Die Anzahl der Testinstanzen mal die Laufzeit je Instanz darf 300 nicht überschreiten. Die **Generator-Tests** umfassen 30 Instanzen, also höchstens 10 Sekunden je Instanz; bei **Tests aus Datei** zählen nur die gültigen Testdateien. Ist die Laufzeit zu groß, wird kein Test ausgeführt, und die Meldung nennt die größte mögliche Laufzeit je Instanz.
 - **Generator-Tests**: Startet automatisierte Tests mit vom Programm erzeugten Testinstanzen.
 - **Tests aus Datei**: Öffnet einen Dateiauswahl-Dialog, in dem Sie eine oder mehrere Testdateien (`*.csv`) auswählen. Die gültigen Testdateien werden ausgeführt; Dateien, die keine gültigen Testdateien sind, werden nach dem Testlauf mit dem Grund aufgelistet. Ist keine der ausgewählten Dateien gültig, wird kein Test ausgeführt, und alle Dateien werden aufgelistet.
 - **Abbrechen**: Bricht einen laufenden Test ab.

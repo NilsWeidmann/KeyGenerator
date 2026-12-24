@@ -1,81 +1,130 @@
-# Endbenutzer-Lizenzvertrag (EULA)
+# Lizenz- und Nutzungsbedingungen
 
-> **WICHTIG:** Bitte lesen Sie diese Lizenzvereinbarung sorgfältig durch, bevor Sie mit der
-> Installation fortfahren. Durch das Klicken auf „Ich akzeptiere die Bedingungen" oder die
-> Installation der Software erklären Sie sich mit den Bedingungen dieser Vereinbarung
-> einverstanden.
+> **WICHTIG:** Bitte lesen Sie diese Bedingungen sorgfältig durch. Mit Ihrer Zustimmung im
+> Installationsprogramm der Desktop-Anwendung oder mit dem Klick auf „Akzeptieren" in der
+> Webanwendung erklären Sie sich mit diesen Bedingungen einverstanden.
 
 ## 1. Gegenstand der Vereinbarung
 
-Diese Vereinbarung regelt die Nutzung der Software KeyGenerator (nachfolgend „Software") in der
-vorliegenden Version zwischen Ihnen (dem „Nutzer") und Nils Weidmann (dem „Urheber").
+Diese Vereinbarung regelt die Nutzung der Software KeyGenerator zwischen Ihnen (dem „Nutzer") und
+Nils Weidmann (dem „Urheber"). Sie gilt für die Desktop-Anwendung in der vorliegenden Version und
+für die Webanwendung in ihrer jeweils bereitgestellten Fassung (gemeinsam nachfolgend „Software").
 
-## 2. Lizenzgewährung und Nutzungsbeschränkungen
+## 2. Begriffsbestimmungen
 
-- **Nicht-kommerzielle Nutzung:** Der Urheber gewährt dem Nutzer ein nicht-exklusives,
-  nicht-übertragbares Recht, die Software ausschließlich für private, nicht-kommerzielle Zwecke
-  zu nutzen.
-- **Versionseinschränkung:** Diese Lizenz gilt ausdrücklich nur für die vorliegende Version der
-  Software. Der Urheber behält sich das Recht vor, zukünftige Versionen, Updates oder
-  Erweiterungen unter geänderten Lizenzbedingungen oder gegen Entgelt (Freemium-Modell)
-  bereitzustellen.
-- **Kommerzielle Nutzung:** Jegliche Nutzung der Software in einem geschäftlichen oder
-  kommerziellen Umfeld ist ohne eine gesonderte, schriftliche Genehmigung des Urhebers untersagt.
+- **Spielbetriebsnutzung:** Jede Nutzung der Software, um Schlüsselzahlen, Spielpläne oder
+  sonstige Planungsergebnisse für einen tatsächlich ausgetragenen Spielbetrieb zu erstellen,
+  zu prüfen oder zu verändern, insbesondere für Staffeln, Ligen oder Spielklassen eines
+  Sportverbands, seiner Untergliederungen (z. B. Bezirke, Kreise) oder eines Vereins. Es kommt
+  nicht darauf an, ob der Nutzer haupt- oder ehrenamtlich handelt, ob die Organisation
+  gemeinnützig ist oder ob mit der Nutzung ein Gewinn erzielt wird.
+- **Erprobung:** Die Nutzung der Software, um ihre Eignung für die eigenen Zwecke zu prüfen.
 
-## 3. Beschränkungen (Reverse Engineering & Schutz)
+## 3. Lizenzgewährung
+
+Der Urheber gewährt dem Nutzer ein einfaches (nicht-exklusives), nicht übertragbares und nicht
+unterlizenzierbares Recht, die Software in folgendem Umfang unentgeltlich zu nutzen:
+
+- **Private Nutzung:** zu rein privaten Zwecken, die keine Spielbetriebsnutzung sind;
+- **Forschung und Lehre:** an Hochschulen und Forschungseinrichtungen, sofern die Ergebnisse
+  nicht für eine Spielbetriebsnutzung verwendet werden;
+- **Befristete Erprobung:** zur Erprobung bis einschließlich **31. Juli 2027**. Während dieses
+  Zeitraums ist auch eine Spielbetriebsnutzung gestattet.
+
+Mit Ablauf des 31. Juli 2027 erlischt das Recht zur Erprobung, ohne dass es einer Kündigung
+bedarf. Bereits vor diesem Zeitpunkt erstellte und veröffentlichte Planungsergebnisse dürfen
+weiter verwendet werden.
+
+## 4. Lizenzpflichtige Nutzung
+
+- Jede Spielbetriebsnutzung nach dem 31. Juli 2027 sowie jede sonstige Nutzung, die nicht
+  unter Abschnitt 3 fällt, bedarf eines gesonderten schriftlichen Lizenzvertrags mit dem
+  Urheber. Dieser Vertrag ist in der Regel entgeltlich.
+- Anfragen zu Lizenzen richten Sie bitte an den Urheber über die in Abschnitt 6 genannte
+  Webseite.
+
+## 5. Beschränkungen
 
 - **Reverse Engineering:** Es ist dem Nutzer untersagt, die Software zu dekompilieren, zu
   disassemblieren, zu entschlüsseln oder auf andere Weise zu versuchen, den Quellcode der
-  Software abzuleiten (Reverse Engineering), sofern dies nicht ausdrücklich durch geltendes Recht
-  gestattet ist.
-- **Modifikation:** Die Software darf nicht verändert, angepasst oder in andere Programme
-  integriert werden.
+  Software abzuleiten (Reverse Engineering), soweit dies nicht durch zwingendes Recht gestattet
+  ist (insbesondere § 69e UrhG). Dies gilt auch für die Programmteile, die die Webanwendung zur
+  Ausführung in Ihren Browser lädt.
+- **Modifikation und Integration:** Die Software darf nicht verändert, angepasst oder in andere
+  Programme oder Dienste integriert werden, soweit dies nicht in einem Lizenzvertrag nach
+  Abschnitt 4 ausdrücklich gestattet ist.
+- **Bereitstellung für Dritte:** Die Software darf Dritten nicht als Dienstleistung zur
+  Verfügung gestellt werden (z. B. Planung im Auftrag oder Betrieb als Online-Dienst).
+- **Schutzmaßnahmen der Webanwendung:** Die Webanwendung darf nicht automatisiert oder in einer
+  Weise genutzt werden, die ihren Betrieb beeinträchtigt. Technische Schutzmaßnahmen (z. B. die
+  Begrenzung der Anfragen) dürfen nicht umgangen werden.
 
-## 4. Urheberrecht und Eigentum
+## 6. Weitergabe- und Veröffentlichungsverbot
+
+- Die Desktop-Anwendung sowie ihr Installationsprogramm dürfen nicht ohne ausdrückliche
+  Genehmigung des Urhebers weitergegeben, auf Drittplattformen, Filesharing-Diensten oder
+  anderen Webseiten hochgeladen oder dort zum Download angeboten werden.
+- Der offizielle Bezugsweg ist ausschließlich die Webseite des Urhebers
+  (www.keygenerator.eu).
+
+## 7. Urheberrecht und Eigentum
 
 Die Software wird lizenziert, nicht verkauft. Alle Eigentumsrechte, Urheberrechte und sonstigen
-Schutzrechte an der Software verbleiben beim Urheber. Die Software ist durch internationale
-Urheberrechtsgesetze geschützt.
+Schutzrechte an der Software verbleiben beim Urheber. Die Software enthält Komponenten Dritter
+(z. B. Google OR-Tools), für die deren eigene Lizenzbedingungen gelten; diese bleiben von dieser
+Vereinbarung unberührt.
 
-## 5. Weitergabe- und Veröffentlichungsverbot
+## 8. Gewährleistung und Haftung
 
-- Die Software sowie der Installer dürfen nicht ohne ausdrückliche Genehmigung des Urhebers auf
-  Drittplattformen, Filesharing-Diensten oder anderen Webseiten hochgeladen oder dort zum Download
-  angeboten werden.
-- Der offizielle Bezugsweg ist ausschließlich das vom Urheber benannte öffentliche
-  GitHub-Repository (nilsweidmann.github.io/KeyGenerator/).
+- **„Wie besehen" (As-Is):** Soweit die Software nach Abschnitt 3 unentgeltlich überlassen
+  wird, übernimmt der Urheber keine Gewährleistung für die Funktion, Fehlerfreiheit oder Eignung
+  der Software für einen bestimmten Zweck, es sei denn, er hat einen Mangel arglistig
+  verschwiegen.
+- **Verfügbarkeit der Webanwendung:** Ein Anspruch auf eine bestimmte Verfügbarkeit der
+  Webanwendung besteht nicht. Der Urheber kann die Webanwendung jederzeit ändern, vorübergehend
+  unterbrechen oder einstellen.
+- **Haftungsbeschränkung:** Bei unentgeltlicher Überlassung haftet der Urheber – gleich aus
+  welchem Rechtsgrund – nur für Vorsatz und grobe Fahrlässigkeit. Unberührt bleibt die Haftung
+  für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit sowie nach dem
+  Produkthaftungsgesetz.
+- **Prüfpflicht:** Planungsergebnisse der Software sind vor ihrer Veröffentlichung vom Nutzer
+  auf Richtigkeit und Vollständigkeit zu prüfen.
+- **Datensicherung:** Der Nutzer ist selbst dafür verantwortlich, seine Daten regelmäßig zu
+  sichern. Die Webanwendung speichert Daten nur im Browser des Nutzers.
+- Für eine Nutzung nach Abschnitt 4 gelten die Gewährleistungs- und Haftungsregelungen des
+  jeweiligen Lizenzvertrags.
 
-## 6. Gewährleistungs- und Haftungsausschluss
+## 9. Änderungen der Bedingungen
 
-- **„Wie besehen" (As-Is):** Die Software wird kostenlos zur Verfügung gestellt. Der Urheber
-  übernimmt keine Gewährleistung für die Funktion, Fehlerfreiheit oder Eignung der Software für
-  einen bestimmten Zweck.
-- **Haftungsbeschränkung:** Der Urheber haftet – gleich aus welchem Rechtsgrund – nur für
-  Schäden, die auf Vorsatz oder grober Fahrlässigkeit beruhen. Die Haftung für leichte
-  Fahrlässigkeit, mittelbare Schäden oder entgangenen Gewinn ist, soweit gesetzlich zulässig,
-  ausgeschlossen.
+Der Urheber behält sich vor, diese Bedingungen zu ändern. Für die Desktop-Anwendung gelten
+geänderte Bedingungen ab der nächsten Version; in der Webanwendung muss der Nutzer geänderten
+Bedingungen vor der weiteren Nutzung erneut zustimmen. Ein Anspruch auf kostenlose Updates oder
+auf eine Verlängerung des Erprobungszeitraums besteht nicht.
 
-## 7. Änderungen der Lizenzbedingungen
+## 10. Datenerhebung und Datenschutz
 
-Der Urheber behält sich vor, dieses Lizenzmodell für zukünftige Versionen anzupassen. Ein
-Anspruch auf lebenslange kostenlose Updates besteht nicht.
-
-## 8. Datenerhebung und Datenschutz
-
-- **Aktueller Status:** In der vorliegenden Version ist die Software für die vollständige
-  Offline-Nutzung konzipiert. Es werden keine personenbezogenen Daten erhoben oder an den Urheber
-  übertragen.
-- **Vorbehalt zukünftiger Datenerhebung:** Der Urheber behält sich das Recht vor, in zukünftigen
-  Updates oder durch die Aktivierung optionaler Funktionen technische Daten und damit verbundene
-  Informationen zu erheben (z. B. technische Informationen über Ihr Gerät, System- und
-  Anwendungssoftware sowie Peripheriegeräte).
+- **Desktop-Anwendung:** In der vorliegenden Version ist die Desktop-Anwendung für die
+  vollständige Offline-Nutzung konzipiert. Es werden keine personenbezogenen Daten erhoben oder
+  an den Urheber übertragen.
+- **Webanwendung:** Welche Daten die Webanwendung verarbeitet, beschreibt ihre
+  Datenschutzerklärung.
+- **Eingegebene Daten:** Der Nutzer stellt sicher, dass er berechtigt ist, die von ihm in die
+  Software eingegebenen oder importierten Daten für die Planung zu verwenden.
+- **Vorbehalt zukünftiger Datenerhebung:** Der Urheber behält sich das Recht vor, in
+  zukünftigen Versionen oder durch die Aktivierung optionaler Funktionen technische Daten zu
+  erheben (z. B. technische Informationen über Ihr Gerät, System- und Anwendungssoftware).
+  Dies geschieht nur, nachdem der Nutzer darüber vorab informiert wurde.
 - **Zweck:** Sofern eine Datenerhebung erfolgt, dient diese ausschließlich der Verbesserung der
-  Software, der Fehlerbehebung sowie der Überprüfung der Einhaltung dieser Lizenzbedingungen
-  (z. B. zur Validierung einer Lizenz im Rahmen eines zukünftigen Freemium-Modells).
-- **Datenschutzerklärung:** Jegliche Verarbeitung von Daten erfolgt im Einklang mit den geltenden
-  Datenschutzgesetzen (insbesondere der DSGVO).
+  Software, der Fehlerbehebung sowie der Überprüfung der Einhaltung dieser Bedingungen
+  (z. B. zur Validierung einer Lizenz).
+- **Datenschutzgesetze:** Jegliche Verarbeitung von Daten erfolgt im Einklang mit den
+  geltenden Datenschutzgesetzen (insbesondere der DSGVO).
 
-## 9. Schlussbestimmungen
+## 11. Schlussbestimmungen
 
-Sollten einzelne Bestimmungen dieses Vertrages unwirksam sein, bleibt die Wirksamkeit der übrigen
-Bestimmungen unberührt.
+- Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts.
+  Zwingende Verbraucherschutzvorschriften des Staates, in dem ein Verbraucher seinen
+  gewöhnlichen Aufenthalt hat, bleiben unberührt.
+- Gesonderte Vereinbarungen nach Abschnitt 4 gehen dieser Vereinbarung vor.
+- Sollten einzelne Bestimmungen dieser Vereinbarung unwirksam sein, bleibt die Wirksamkeit der
+  übrigen Bestimmungen unberührt.

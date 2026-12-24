@@ -53,7 +53,8 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 
-  if (sourceText.endsWith('.md')) {
+  // LICENSE is Markdown without the extension (Lizenz- und Nutzungsbedingungen, nutzungsbedingungen.html).
+  if (sourceText.endsWith('.md') || sourceText === 'LICENSE') {
     fetch(sourceText)
       .then(function(res) {
         if (!res.ok) throw new Error('Network response was not ok');
